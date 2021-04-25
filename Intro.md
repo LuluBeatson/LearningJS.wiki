@@ -14,14 +14,14 @@ comment
 ## Print messages
 
 ```jsx
-console.log('Hi there!');
+console.log('Hi there!')
 // Prints: Hi there!
 ```
 
 ## Typeof
 
 ```jsx
-let newVariable = 'Playing around with typeof.';
+let newVariable = 'Playing around with typeof.'
 
 console.log(typeof newVariable)
 // pints "string"
@@ -31,24 +31,25 @@ console.log(typeof newVariable)
 
 ```jsx
 // Returns a number between 0 and 1
-Math.random();
+Math.random()
 ```
 
 ## Numbers
 
 ```jsx
-let amount = 6;
-let price = 4.99;
+let amount = 6
+let price = 4.99
 ```
 
 ## Booleans
 
 ```jsx
-let lateToWork = true;
+let lateToWork = true
 ```
 
-## Null
+## Null & Undefined
 
 ```jsx
-let x = null;
+let x = null
+let y= undefined
 ```
